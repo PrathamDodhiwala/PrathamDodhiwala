@@ -25,12 +25,12 @@ Internship experience across data analytics, Generative AI, Python development a
 - **Built with:** Python, pandas, NumPy, Matplotlib, Seaborn, SciPy, Jupyter
 - **Result:** Internship major project (VOIS / AICTE) on 4,000 farm-level records. Crop-normalised yield is highest in Kharif (ANOVA p < 0.001), loss-making farms rise from 42.2% in Kharif to 64.5% in Zaid, Rainfed and drip irrigation beat flood on water efficiency in every season, and disease/pest risk is highest in Kharif (54.5%).
 
-### [Enterprise Data Intelligence Dashboard](https://github.com/PrathamDodhiwala/day_01_enterprise-data-intelligence)
+### [ChurnIQ-AI — Customer Churn Prediction](https://github.com/PrathamDodhiwala/ChurnIQ-AI)
 
-![Enterprise dashboard output on sample data: experience vs performance with IQR outliers ringed](assets/projects/enterprise-dashboard.png)
-- **Problem:** Profiling, cleaning and checking a new dataset usually means scattered scripts before any analysis can start.
-- **Built with:** Python, Pandas, SQLite, Streamlit, Isolation Forest, Plotly
-- **Result:** One dashboard for CSV/Excel upload, profiling, cleaning and EDA, with IQR, Z-score and Isolation Forest anomaly detection, a read-only SQL console, and CSV/Excel/JSON report export.
+![ChurnIQ output: churn by contract type and tenure, with random forest test metrics](assets/projects/churniq.png)
+- **Problem:** Which customers are likely to churn, early enough for a retention team to act?
+- **Built with:** Python, pandas, scikit-learn, Streamlit, Plotly
+- **Result:** Rebuilt on IBM's Telco churn sample (7,043 fictional labelled customers, 26.5% churn). Random forest scored ROC-AUC 0.842 and 80% recall on a stratified 20% test set; month-to-month churn is 42.7% vs 2.8% on two-year contracts. Retrain-on-setup, no committed model file.
 
 ### [Intelligent Supply Chain Optimization](https://github.com/PrathamDodhiwala/day_03_intelligent_supply_chain_optimization)
 
