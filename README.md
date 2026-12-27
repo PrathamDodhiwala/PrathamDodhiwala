@@ -111,7 +111,7 @@ REST APIs · testing · debugging
 - Building **Strateryl** and **Karivion** (details soon).
 - Deepening **SQL and Power BI** for analyst roles, alongside Generative AI internship work.
 
-<p align="center"><img alt="Currently building: AEGIS, Strateryl, Karivion — and the 60-day marathon, now 60/60 complete" src="assets/currently-building.svg?v=2" width="100%"></p>
+<p align="center"><img alt="Currently building: AEGIS, Strateryl, Karivion — and the 60-day marathon, now 60/60 complete" src="assets/currently-building-v2.svg" width="100%"></p>
 
 Full series index: **[60-Day Project Marathon](https://github.com/PrathamDodhiwala/60-day-project-marathon)** — every day build in one table.
 
@@ -120,7 +120,7 @@ Full series index: **[60-Day Project Marathon](https://github.com/PrathamDodhiwa
 <p align="center"><img alt="Contribution snake animation" src="https://raw.githubusercontent.com/PrathamDodhiwala/PrathamDodhiwala/output/github-snake.svg" width="100%"></p>
 
 <p align="center">
-  <img alt="The signal, not the noise — 111 public repositories, 99 Python-primary repos, 60 of 60 day builds complete, 54 demo videos" src="assets/stats-signal.svg?v=2" width="100%">
+  <img alt="The signal, not the noise — 111 public repositories, 99 Python-primary repos, 60 of 60 day builds complete, 54 demo videos" src="assets/stats-signal-v2.svg" width="100%">
 </p>
 
 <p align="center">
