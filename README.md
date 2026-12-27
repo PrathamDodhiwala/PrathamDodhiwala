@@ -18,7 +18,7 @@
 
 Final-year B.Sc. Data Science student in Mumbai (University of Mumbai, expected 2027), targeting **Data Analyst, Business Analyst and Data Science** roles.
 I build end-to-end analytics and ML tools — dashboards, forecasting, and fraud/risk prototypes — with Python, SQL, scikit-learn and Streamlit; synthetic or educational data is always labelled as such.
-Internship experience across data analytics, Generative AI, Python development and cybersecurity. Open to roles in Mumbai and remote.
+Internship experience across data analytics, Generative AI, Python development and cybersecurity. Just completed a **60-day project marathon — 60 public builds in 60 days**, each with screenshots or a demo video. Open to roles in Mumbai and remote.
 
 ## Featured projects
 
@@ -41,6 +41,7 @@ Internship experience across data analytics, Generative AI, Python development a
 ![Supply chain output: 14-day XGBoost forecast and OR-Tools replenishment plan](assets/projects/supply-chain.png)
 - **Problem:** How much stock to reorder, per product, without breaching supplier capacity?
 - **Built with:** Python, XGBoost, OR-Tools, Streamlit
+- **Proof:** [Screenshots in repo](https://github.com/PrathamDodhiwala/intelligent_supply_chain_optimization_day_03/tree/main/media) · automated tests in CI
 - **Result:** Forecasts product demand over a 7–30 day horizon, estimates safety stock, and recommends replenishment quantities under capacity constraints, with automated tests. Demo data is synthetic; CSV upload with schema validation is supported.
 
 ### [ServiceDesk AI](https://github.com/PrathamDodhiwala/ServiceDeskAI)
@@ -62,9 +63,16 @@ Internship experience across data analytics, Generative AI, Python development a
 ![CREDORA synthetic portfolio output: exposure and expected loss by segment](assets/projects/credora.png)
 - **Problem:** How do portfolio-level credit risk, expected loss and risk pricing behave under stress?
 - **Built with:** Python, NumPy, pandas, SciPy, Excel financial modelling
+- **Proof:** [▶ Watch the demo video](https://github.com/PrathamDodhiwala/CREDORA_day_37/blob/main/media/demo.mp4)
 - **Result:** Synthetic, educational build: 10,000 borrower rows, a 21-sheet financial model with portfolio calculations, documented methodology, assumptions and dataset provenance. Financial checks passed at aggregate level; not a production banking system.
 
-> More work: a 40-day public build series (`day_01`–`day_40`) spanning ML, NLP, forecasting, anomaly detection and financial analytics — Days 31–40 are finance, credit-risk, lending and AML prototypes on synthetic, educational data.
+> **60-day project marathon — complete.** One public build a day for 60 days, spanning ML, NLP, forecasting, anomaly detection and financial analytics. Days 31–60 are finance, credit-risk, lending, AML, derivatives, insurance and M&A prototypes on synthetic, educational data. Every repo carries proof you can watch: screenshots for Days 1–6, a demo video for Days 7–60. Full index: **[60-Day Project Marathon](https://github.com/PrathamDodhiwala/60-day-project-marathon)**.
+
+**Marathon highlights — start here:**
+- [INSURIA_day_55](https://github.com/PrathamDodhiwala/INSURIA_day_55) — insurance/actuarial modelling · [▶ demo](https://github.com/PrathamDodhiwala/INSURIA_day_55/blob/main/media/demo.mp4)
+- [MERGEX_day_56](https://github.com/PrathamDodhiwala/MERGEX_day_56) — M&A, LBO and private-equity modelling · [▶ demo](https://github.com/PrathamDodhiwala/MERGEX_day_56/blob/main/media/demo.mp4)
+- [DERIVEX_day_47](https://github.com/PrathamDodhiwala/DERIVEX_day_47) — options pricing research studio · [▶ demo](https://github.com/PrathamDodhiwala/DERIVEX_day_47/blob/main/media/demo.mp4)
+- [TITAN_day_60](https://github.com/PrathamDodhiwala/TITAN_day_60) — integrated financial intelligence — the Day 60 finale · [▶ demo](https://github.com/PrathamDodhiwala/TITAN_day_60/blob/main/media/demo.mp4)
 
 ## Tech stack
 
@@ -98,12 +106,12 @@ REST APIs · testing · debugging
 
 ## Currently learning & building
 
-- Extending my public build series toward a **60-day project challenge** — Days 1–40 are already public across analytics, ML and financial prototypes.
+- **60-day project marathon: 60/60 complete** — every day build is public with screenshots or a demo video in its repo. Next up: live demos for the strongest builds.
 - Designing **AEGIS**, a college capstone proposal for evaluating LLM reliability — hallucination, prompt injection, bias, PII leakage, cost/latency and audit reporting (proposal stage).
 - Building **Strateryl** and **Karivion** (details soon).
 - Deepening **SQL and Power BI** for analyst roles, alongside Generative AI internship work.
 
-<p align="center"><img alt="Currently building: AEGIS, Strateryl, Karivion, 60-day marathon" src="assets/currently-building.svg" width="100%"></p>
+<p align="center"><img alt="Currently building: AEGIS, Strateryl, Karivion — and the 60-day marathon, now 60/60 complete" src="assets/currently-building.svg" width="100%"></p>
 
 Full series index: **[60-Day Project Marathon](https://github.com/PrathamDodhiwala/60-day-project-marathon)** — every day build in one table.
 
@@ -112,7 +120,7 @@ Full series index: **[60-Day Project Marathon](https://github.com/PrathamDodhiwa
 <p align="center"><img alt="Contribution snake animation" src="https://raw.githubusercontent.com/PrathamDodhiwala/PrathamDodhiwala/output/github-snake.svg" width="100%"></p>
 
 <p align="center">
-  <img alt="The signal, not the noise — 88 repositories, 253 contributions, 159 commits last year, 78 Python-primary repos, 40-day build series" src="assets/stats-signal.svg" width="100%">
+  <img alt="The signal, not the noise — 111 public repositories, 99 Python-primary repos, 60 of 60 day builds complete, 54 demo videos" src="assets/stats-signal.svg" width="100%">
 </p>
 
 <p align="center">
@@ -130,3 +138,4 @@ Full series index: **[60-Day Project Marathon](https://github.com/PrathamDodhiwa
 - Email: [prathamdodhiwala17@gmail.com](mailto:prathamdodhiwala17@gmail.com)
 - Resume: [Pratham_Dodhiwala_Resume.pdf](assets/Pratham_Dodhiwala_Resume.pdf)
 - Based in Mumbai, Maharashtra, India
+- Languages: English · Hindi · Gujarati · Marathi
