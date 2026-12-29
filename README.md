@@ -107,11 +107,11 @@ REST APIs · testing · debugging
 ## Currently learning & building
 
 - **60-day project marathon: 60/60 complete** — every day build is public with screenshots or a demo video in its repo. Next up: live demos for the strongest builds.
-- Designing **AEGIS**, a college capstone proposal for evaluating LLM reliability — hallucination, prompt injection, bias, PII leakage, cost/latency and audit reporting (proposal stage).
+- Designing **STAMPFILE**, a college capstone proposal for evaluating LLM reliability — hallucination, prompt injection, bias, PII leakage, cost/latency and audit reporting (proposal stage).
 - Building **Strateryl** and **Karivion** (details soon).
 - Deepening **SQL and Power BI** for analyst roles, alongside Generative AI internship work.
 
-<p align="center"><img alt="Currently building: AEGIS, Strateryl, Karivion — and the 60-day marathon, now 60/60 complete" src="assets/currently-building-v3.svg" width="100%"></p>
+<p align="center"><img alt="Currently building: STAMPFILE, Strateryl, Karivion — and the 60-day marathon, now 60/60 complete" src="assets/currently-building-v4.svg" width="100%"></p>
 
 Full series index: **[60-Day Project Marathon](https://github.com/PrathamDodhiwala/60-day-project-marathon)** — every day build in one table.
 
